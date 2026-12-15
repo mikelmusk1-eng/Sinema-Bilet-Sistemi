@@ -1,0 +1,4 @@
+target/
+sinema.db
+.idea/
+*.iml
